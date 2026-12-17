@@ -1,0 +1,9 @@
+{
+  "entity.mc_1000ai_hunt.hunter": "AI Hunter",
+  "item.mc_1000ai_hunt.spawn_wand": "AI Spawn Wand",
+  "item.mc_1000ai_hunt.hunter_compass": "Hunter Tracker Compass",
+  "key.categories.mc_1000ai_hunt": "1000 AI Manhunt",
+  "key.mc_1000ai_hunt.menu": "Director Menu",
+  "key.mc_1000ai_hunt.revive": "Revive Teammate",
+  "key.mc_1000ai_hunt.toggle_freeze": "Start / Freeze AI"
+}

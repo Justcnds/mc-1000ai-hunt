@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "mc_1000ai_hunt:item/hunter_compass_10"
+                 },
+    "parent":  "minecraft:item/generated"
+}

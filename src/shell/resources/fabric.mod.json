@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "mc_1000ai_hunt",
+  "version": "1.0.0",
+  "name": "1000 AI 猎人追杀",
+  "description": "千人高智商 AI 猎人追杀玩法：具备 HTN 合成规划、虚拟分批同屏调度、多人击杀复活与自定义猎手皮肤。",
+  "authors": [
+    "没钱买面包のcn"
+  ],
+  "license": "MIT",
+  "icon": "assets/mc_1000ai_hunt/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.aihunt.shell.AiHuntShellMod"
+    ],
+    "client": [
+      "com.aihunt.shell.AiHuntClientShellMod"
+    ],
+    "modmenu": [
+      "com.aihunt.shell.AiHuntModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "cnhub": "*"
+  }
+}

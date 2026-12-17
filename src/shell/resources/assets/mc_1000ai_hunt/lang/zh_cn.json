@@ -1,0 +1,9 @@
+{
+  "entity.mc_1000ai_hunt.hunter": "AI 猎手",
+  "item.mc_1000ai_hunt.spawn_wand": "AI 刷怪魔杖",
+  "item.mc_1000ai_hunt.hunter_compass": "猎手追踪指南针",
+  "key.categories.mc_1000ai_hunt": "1000 AI 追杀",
+  "key.mc_1000ai_hunt.menu": "总控面板",
+  "key.mc_1000ai_hunt.revive": "复活倒地队友",
+  "key.mc_1000ai_hunt.toggle_freeze": "开始/冻结 AI 行动"
+}
